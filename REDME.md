@@ -97,8 +97,8 @@ A modern, full-stack e-commerce platform built with the MERN stack, offering a s
    ```
 
 6. **Access the application**
-   - Frontend: http://localhost:3000
-   - Backend API: http://localhost:8000
+   - Frontend: https://shop-ease-65cc.vercel.app/
+   - Backend API: https://shop-ease-gamma-ashen.vercel.app/
 
 ## 📡 API Documentation
 
